@@ -28,3 +28,32 @@ This project uses the **Icelandic 16-electrode Electrohysterogram Database (`ice
   * `wfdb` (for reading PhysioNet EHG signal headers and records)
   * `scipy` (signal filtering and statistical testing)
   * `matplotlib`
+ 
+---
+
+## Repository Map
+
+```text
+BMEN-600-Group-19/
+├── README.md                              # Project overview, setup, and reproduction guide
+├── data/
+│   └── processed/                         # Filtered cohort tables (Table1_induced.xlsx, Table2_cesarean.xlsx, etc.)
+├── notebooks/
+│   ├── Filtered_data.ipynb                # Data cleaning, bandpass filtering, and cohort table generation
+│   ├── [Analysis_Notebook_2].ipynb        # Longitudinal median frequency extraction across channels S1–S4
+│   └── [Visual_Inspection_Notebook3].ipynb # Statistical testing and visual inspection figure generation
+└── Visual_Inspection_Notebook3Output/     # Exported EHG visual inspection plots (e.g., S4 channel outputs)
+
+---
+
+## Steps to Run the Analysis & Expected Outputs
+
+1. **Data Filtering & Cohort Setup (`notebooks/Filtered_data.ipynb`)**
+   * **Input:** Raw PhysioNet `icehg-ds` (v1.0.1) records and metadata tables.
+   * **Output:** Generates the cleaned cohort spreadsheets in `data/processed/` (`Table1_induced.xlsx`, `Table2_cesarean.xlsx`) corresponding to **Table 1** and **Table 2** (cohort demographics and inclusion criteria) in the final report.
+2. **Median Frequency Extraction & Statistical Analysis (`notebooks/[Analysis_Notebook_2].ipynb`)**
+   * **Input:** Filtered cohort files from `data/processed/`.
+   * **Output:** Computes longitudinal median frequencies (23–31 weeks gestation) across recording channels S1–S4 and produces **Table 3 / Figure 1** (group comparison statistics).
+3. **Visual Inspection & Channel Plots (`notebooks/[Visual_Inspection_Notebook3].ipynb`)**
+   * **Input:** Processed EHG signal segments.
+   * **Output:** Generates the signal quality and channel comparison plots saved in `Visual_Inspection_Notebook3Output/`, corresponding to **Figure 2 / Figure 3** in the final report.
