@@ -48,6 +48,8 @@ BMEN-600-Group-19/
 
 ## Steps to Run the Analysis & Expected Outputs
 
+---
+
 1. **Data Filtering & Cohort Setup (`notebooks/Filtered_data.ipynb`)**
    * **Input:** Raw PhysioNet `icehg-ds` (v1.0.1) records and metadata tables.
    * **Output:** Generates the cleaned cohort spreadsheets in `data/processed/` (`Table1_induced.xlsx`, `Table2_cesarean.xlsx`) corresponding to **Table 1** and **Table 2** (cohort demographics and inclusion criteria) in the final report.
