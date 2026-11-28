@@ -40,8 +40,8 @@ BMEN-600-Group-19/
 │   └── processed/                         # Filtered cohort tables (Table1_induced.xlsx, Table2_cesarean.xlsx, etc.)
 ├── notebooks/
 │   ├── Filtered_data.ipynb                # Data cleaning, bandpass filtering, and cohort table generation
-│   ├── [Analysis_Notebook_2].ipynb        # Longitudinal median frequency extraction across channels S1–S4
-│   └── [Visual_Inspection_Notebook3].ipynb # Statistical testing and visual inspection figure generation
+│   ├── 02_Creating_S4_and_Trimming_EHG_Recordings-2.ipynb  # Longitudinal median frequency extraction across channels S1–S4
+│   └── 03_Visually_Inspecting_The_Data.ipynb # Statistical testing and visual inspection figure generation
 └── Visual_Inspection_Notebook3Output/     # Exported EHG visual inspection plots (e.g., S4 channel outputs)
 ```
 
