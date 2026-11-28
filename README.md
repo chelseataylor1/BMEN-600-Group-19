@@ -46,7 +46,7 @@ BMEN-600-Group-19/
 
 ---
 
-## **Steps to Run the Analysis & Expected Outputs**
+## Steps to Run the Analysis & Expected Outputs
 
 1. **Data Filtering & Cohort Setup (`notebooks/Filtered_data.ipynb`)**
    * **Input:** Raw PhysioNet `icehg-ds` (v1.0.1) records and metadata tables.
