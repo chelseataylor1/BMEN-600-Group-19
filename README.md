@@ -41,7 +41,7 @@ BMEN-600-Group-19/
 ├── notebooks/
 │   ├── Filtered_data.ipynb                # Data cleaning, bandpass filtering, and cohort table generation
 │   ├── 02_Creating_S4_and_Trimming_EHG_Recordings-2.ipynb  # Longitudinal median frequency extraction across channels S1–S4
-│   └── 03_Visually_Inspecting_The_Data.ipynb # Statistical testing and visual inspection figure generation
+│   └── 03_Visually_Inspecting_The_Data.ipynb  # Statistical testing and visual inspection figure generation
 └── Visual_Inspection_Notebook3Output/     # Exported EHG visual inspection plots (e.g., S4 channel outputs)
 ```
 
@@ -52,9 +52,9 @@ BMEN-600-Group-19/
 1. **Data Filtering & Cohort Setup (`notebooks/Filtered_data.ipynb`)**
    * **Input:** Raw PhysioNet `icehg-ds` (v1.0.1) records and metadata tables.
    * **Output:** Generates the cleaned cohort spreadsheets in `data/processed/` (`Table1_induced.xlsx`, `Table2_cesarean.xlsx`) corresponding to **Table 1** and **Table 2** (cohort demographics and inclusion criteria) in the final report.
-2. **Median Frequency Extraction & Statistical Analysis (`notebooks/[Analysis_Notebook_2].ipynb`)**
+2. **Median Frequency Extraction & Statistical Analysis (`02_Creating_S4_and_Trimming_EHG_Recordings-2.ipynb`)**
    * **Input:** Filtered cohort files from `data/processed/`.
    * **Output:** Computes longitudinal median frequencies (23–31 weeks gestation) across recording channels S1–S4 and produces **Table 3 / Figure 1** (group comparison statistics).
-3. **Visual Inspection & Channel Plots (`notebooks/[Visual_Inspection_Notebook3].ipynb`)**
+3. **Visual Inspection & Channel Plots (`03_Visually_Inspecting_The_Data.ipynb`)**
    * **Input:** Processed EHG signal segments.
    * **Output:** Generates the signal quality and channel comparison plots saved in `Visual_Inspection_Notebook3Output/`, corresponding to **Figure 2 / Figure 3** in the final report.
