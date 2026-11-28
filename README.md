@@ -43,6 +43,7 @@ BMEN-600-Group-19/
 │   ├── [Analysis_Notebook_2].ipynb        # Longitudinal median frequency extraction across channels S1–S4
 │   └── [Visual_Inspection_Notebook3].ipynb # Statistical testing and visual inspection figure generation
 └── Visual_Inspection_Notebook3Output/     # Exported EHG visual inspection plots (e.g., S4 channel outputs)
+```
 
 ---
 
