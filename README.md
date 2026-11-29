@@ -42,7 +42,7 @@ BMEN-600-Group-19/
 ## Software & Setup
 * **Platform:** Google Colab (Python 3.10+)
 * **Packages:** `numpy`, `pandas`, `wfdb`, `scipy`, `matplotlib`
-* **Note on paths:** Notebook `00` (initial exploration) reads from Google Drive (`/content/drive/MyDrive/BMEN 600/EHG Dataset/files/icehg-ds/1.0.1`). Notebooks `01`–`05` run sufficient and clear explanations on our requirements and process.
+* **Note on paths:** Notebook `00` (initial exploration) reads from Google Drive (`/content/drive/MyDrive/BMEN 600/EHG Dataset/files/icehg-ds/1.0.1`). Notebooks `01`–`05` run self-contained using PhysioNet/GitHub data and packaged `.zip`/`.csv` outputs.
 
 ## Analysis Steps & Expected Outputs
 1. **`notebooks/01_Matched_Pregnancy_Selection_and_Dataset_Preparation.ipynb`**: Downloads  **(`icehg-ds`, v1.0.1)** via `wfdb`, filters for matched pregnancies with 2 longitudinal recordings (`~23 and ~31 weeks`), preprocessing signals and exports `data/processed/OutputFromNotebook1_EHG_Dataset.zip`.
