@@ -51,5 +51,5 @@ BMEN-600-Group-19/
 4. **`notebooks/04_Notebook_Group/ (04a, 04b, 04c)`**: Computes longitudinal median frequency changes (`~23 to ~31 weeks`) across `S1 - S4` for the **Cesarean, Induced-Cesarean, & Induced** cohorts, exporting `Notebook4a.csv`, `Notebook4b.csv`, and `Notebook4c.csv` to `data/processed/OutputFromNotebook4_EHG_Dataset/`.
 5. **`notebooks/05_Calculated Changes and Comparing Delivery Groups.ipynb`**: **Primary analysis & report outputs.** Combines the Notebook 04 CSVs, runs descriptive statistics, generates the group comparison plots (Figure ***), and executes Kruskal-Wallis and Mann-Whitney U tests across delivery groups (Table ***).
 
-## Submitted Version:
+## Submitted Version
 * **Current commit:** on `main` is ***.
