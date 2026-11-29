@@ -9,7 +9,7 @@ How do longitudinal changes in the median frequency of uterine EHG signals betwe
 This project uses the open-access *Icelandic 16-electrode Electrohysterogram Database (`icehg-ds`, v1.0.1)* from PhysioNet:  
 https://www.physionet.org/content/icehg-ds/1.0.1/
 
-No manual download is required to run the main pipeline as Notebook `01` pulls the records directly via `wfdb`.
+No manual download is required to run the main pipeline-Notebook `01` pulls the records directly via `wfdb`.
 
 ## Repository Structure
 ```text
