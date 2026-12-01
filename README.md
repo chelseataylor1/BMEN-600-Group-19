@@ -52,4 +52,4 @@ BMEN-600-Group-19/
 5. **`notebooks/05_Calculated Changes and Comparing Delivery Groups.ipynb`**: **Primary analysis & report outputs.** Combines Notebook 04's CSVs, runs descriptive statistics, generates group comparison (Table 3), and executes Kruskal-Wallis and Mann-Whitney U tests across delivery groups (Table 4).
 
 ## Submitted Version
-* **Current commit:** on `main` is 485ee32.
+* **Current commit:** on `main` is 3b13ab5 + 1.
