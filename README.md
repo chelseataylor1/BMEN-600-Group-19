@@ -6,7 +6,7 @@
 How do longitudinal changes in the median frequency of uterine EHG signals between ~23 and 31 weeks of gestation differ among pregnancies resulting in induced labour, cesarean delivery, or both, and which recording channels (S1–S4) show the greatest differences between groups?
 
 ## Dataset & Access
-This project uses the open-access *Icelandic 16-electrode Electrohysterogram Database (`icehg-ds`, v1.0.1)* from PhysioNet:  
+This project uses the open-access *Induced Cesarean EHG Dataset (`icehg-ds`, v1.0.1)* from PhysioNet:  
 https://www.physionet.org/content/icehg-ds/1.0.1/
 
 No manual download is required to run the main pipeline-Notebook `01` pulls the records directly via `wfdb`.
@@ -52,4 +52,4 @@ BMEN-600-Group-19/
 5. **`notebooks/05_Calculated Changes and Comparing Delivery Groups.ipynb`**: **Primary analysis & report outputs.** Combines Notebook 04's CSVs, runs descriptive statistics, generates group comparison (Table 3), and executes Kruskal-Wallis and Mann-Whitney U tests across delivery groups (Table 4).
 
 ## Submitted Version
-* **Current commit:** on `main` is ***.
+* **Current commit:** on `main` is 485ee32.
